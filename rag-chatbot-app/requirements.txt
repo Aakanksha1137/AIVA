@@ -1,0 +1,10 @@
+streamlit
+openai
+chromadb
+python-dotenv
+requests
+pytest
+httpx
+pdfplumber
+langchain
+sentence_transformers
