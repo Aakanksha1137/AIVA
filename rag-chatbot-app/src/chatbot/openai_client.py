@@ -5,7 +5,7 @@ from openai import OpenAI
 
 class OpenAIClient:
     def __init__(self):
-        self.client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+        self.client = OpenAI(api_key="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")#os.getenv("OPENAI_API_KEY"))
 
     def generate_response(self, prompt, model="gpt-3.5-turbo", max_tokens=1024):
         response = self.client.chat.completions.create(
