@@ -1,0 +1,8 @@
+.*v.*
+.*V.*
+.**venv**
+__pycache__/    
+*.pyc
+venv/
+.idea/
+Ss
