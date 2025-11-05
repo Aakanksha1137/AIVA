@@ -112,25 +112,3 @@ if query and st.session_state.get("collection_name"):
 elif query:
     st.session_state["messages"].append({"role": "assistant", "content": "Please upload and ingest a PDF first."})
     st.rerun()
-
-
-# todo
-"""
-ui improvements
-- better chat history (scrollable, timestamps) 
-- loading spinners during ingestion and response generation
-- error handling for file upload, ingestion, and querying
-- improve prompt with better context formatting
-- add option to select number of context chunks to retrieve
-- option to clear chat history
-- option to re-ingest the same PDF (update collection)
-- better styling ui
-- try to get source chunk citations working
-- try to answer only from context chunks and avoid in general questions
-- change collection name to something unique per upload (timestamp?)
-- add embedding model selection
-- optimize chunk size and overlap for better retrieval
-- change LLM model
-- add option to select LLM model
-
-"""
