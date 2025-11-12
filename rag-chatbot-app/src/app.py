@@ -64,7 +64,7 @@ class RAGPipeline:
 #     res = pipeline.query("my_collection", "What is the summary of the PDF?", top_k=3)
 #     print(res)
 
-
+# If we want to use open-source embeddings instead of OpenAI embeddings, we can use the following code:
 # import os
 # import sys
 # from altair import sample
